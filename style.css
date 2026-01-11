@@ -1,0 +1,39 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#map {
+  height: 60%;
+}
+
+#controls {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+}
+
+#startBtn {
+  background: #2a9d8f;
+}
+
+#stopBtn {
+  background: #e63946;
+}
+
+#speedChart {
+  height: 30%;
+  width: 100%;
+  background: #000;
+}
